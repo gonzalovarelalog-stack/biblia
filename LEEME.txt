@@ -1,0 +1,32 @@
+BIBLIA EXPLICADA - VERSION PARA LA CONGREGACION
+
+QUE ES
+La misma Biblia, para instalar en el telefono y usar sin internet.
+Solo muestra explicaciones y estudios APROBADOS. Trae lectura, buscador,
+glosario, palabras en hebreo y griego, pasajes relacionados, ruta y plan
+diario, notas y editor de mensajes. No usa Claude: no crea textos nuevos.
+
+SUBIRLA A GITHUB (una vez)
+1. En github.com crea un repositorio publico, por ejemplo "biblia".
+2. Descomprime este ZIP. En el repositorio toca "uploading an existing file"
+   y arrastra TODO el contenido, incluida la carpeta "datos". Confirma.
+3. Settings > Pages > Branch: main, carpeta /(root). Guarda.
+4. En unos minutos queda en https://TU-CUENTA.github.io/biblia/
+
+INSTALARLA
+Android (Chrome): menu > Agregar a pantalla principal.
+iPhone o iPad (Safari): Compartir > Agregar a inicio.
+La primera vez abrela con internet y espera cerca de un minuto: descarga la
+Biblia completa. Despues funciona sin senal.
+
+PUBLICAR ESTUDIOS NUEVOS
+1. En la pagina de Claude, aprueba los estudios.
+2. Revision > Descargar aprobados.json.
+3. En GitHub entra a la carpeta "datos" y sube ese archivo, con ese mismo nombre.
+Los telefonos lo reciben la proxima vez que abran la app con internet.
+
+NOTAS DE CADA PERSONA
+Se guardan solo en su telefono. En "Mis notas" se puede descargar un respaldo.
+
+TEXTO: Reina-Valera 1909, dominio publico. Referencias: OpenBible.info (CC BY).
+Diccionario Strong: Open Scriptures (CC BY-SA).

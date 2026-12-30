@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es" data-web><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Biblia explicada</title>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#17141a"><link rel="apple-touch-icon" href="icono-192.png"><link rel="icon" href="icono-192.png">
+<meta name="claude:search" content="Biblia completa en español (Reina-Valera 1909) con explicación verso a verso, palabras en hebreo y griego, referencias cruzadas, buscador, notas, plan diario cronológico, estudios por secciones, glosario y editor de mensajes con descarga en Word. Biblia de estudio con portada negra, estante de 66 libros y números en rojo.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17161a);--ink:light-dark(#19161a,#ece8e6);--soft:light-dark(#5f5860,#b0a8ae);--line:light-dark(#ddd6d8,#3a363d);--red:light-dark(#b80f2c,#ff7386);--wash:light-dark(#f8e9ea,#2e1e23);--cover:light-dark(#17141a,#0b0a0d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.12;margin:0;font-weight:700;text-wrap:balance}h2{font-size:32px}h3{font-size:19px}p{margin:0 0 .8em}
+button,select,input,textarea{font:inherit;font-size:16px;color:inherit;border-radius:6px}
+button{cursor:pointer}a{color:var(--red)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.b,select,input,textarea{min-height:44px;border:1px solid var(--line);background:var(--bg);padding:8px 14px}
+.b.p{background:#b80f2c;border-color:#b80f2c;color:#fff;font-weight:600}.b[aria-pressed=true]{background:var(--wash);border-color:var(--red);color:var(--red)}.b:disabled{opacity:.55;cursor:default}
+a.b{display:inline-flex;align-items:center;text-decoration:none;border-radius:6px}
+.w{max-width:1240px;margin:auto;padding-inline:20px}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.s{color:var(--soft);font-size:14px}
+.scroll{overflow-x:auto}[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--cover);color:#fff;border-bottom:6px solid #b80f2c}
+header .t{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;padding-block:14px 6px}
+header h1{font-size:26px;margin-right:auto}
+nav{display:flex;flex-wrap:wrap}nav a{color:#d9d2d6;text-decoration:none;padding:10px 12px;font-weight:500;border-radius:6px}nav a[aria-current=page]{color:#fff;background:#b80f2c}
+#estante{display:flex;gap:3px;align-items:flex-end;padding-top:12px;scrollbar-width:thin;scrollbar-color:#6b626a transparent}
+#estante button{flex:0 0 31px;border:0;border-radius:3px 3px 0 0;padding:8px 0;writing-mode:vertical-rl;transform:rotate(180deg);border-radius:0 0 3px 3px;font-size:13px;font-weight:600;line-height:31px;text-align:right;transition:height .2s}
+#estante button[aria-current=true]{outline:3px solid #fff;outline-offset:-3px}
+.ley{background:#c4203c;color:#fff}.historia{background:#6d2b3a;color:#fff}.poesia{background:#f0aaa5;color:#2a1014}.profeta{background:#50607f;color:#fff}.evangelio{background:#f6f1f1;color:#2a1014}.carta{background:#9dbccc;color:#10212b}
+</style>
+<header><div class="w"><div class="t"><h1>Biblia explicada</h1>
+<nav aria-label="Secciones"><a href="#leer" data-v="leer">Leer</a><a href="#buscar" data-v="buscar">Buscar</a><a href="#ruta" data-v="ruta">Ruta cronológica</a><a href="#mensajes" data-v="mensajes">Preparar mensaje</a><a href="#notas" data-v="notas">Mis notas</a><a href="#revision" data-v="revision" hidden>Revisión</a></nav></div>
+<div id="estante" class="scroll" role="group" aria-label="Los 66 libros"></div></div></header>
+<style>
+main{padding-block:22px 60px;min-height:70vh}
+#leer .bar{padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:20px}
+#leer .cols{display:grid;grid-template-columns:minmax(0,1fr);gap:40px}
+#cab h2{font-size:40px;font-family:Literata,Georgia,serif;font-weight:600}
+#cab details{margin:10px 0 18px}summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--red);font-weight:600}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;margin:0}dt{color:var(--soft)}dd{margin:0}
+.v{font-family:Literata,Georgia,serif;font-size:var(--fs,20px);line-height:1.65;max-width:68ch;padding:5px 10px;margin:0 -10px;border-radius:6px;cursor:pointer}
+.v:hover{background:var(--wash)}.v b{color:var(--red);font:600 .72em Figtree,sans-serif;margin-right:.5em}
+.v[aria-expanded=true]{background:var(--wash);box-shadow:inset 0 0 0 2px var(--red)}.v.voz{text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:5px}
+.c1 span{background:light-dark(#ffe58a,#6a5510)}.c2 span{background:light-dark(#bfe8c6,#24563a)}.c3 span{background:light-dark(#bfe0f7,#22506f)}.c4 span{background:light-dark(#f9c5d5,#70304a)}
+.v i{font:600 13px Figtree,sans-serif;color:var(--soft);margin-left:.5em;white-space:nowrap}
+.en{max-width:66ch;padding:4px 0 16px 22px}.en strong{display:block}
+#panel{border:2px solid var(--red);border-radius:10px;padding:16px;margin:8px 0 20px;background:var(--bg)}
+#panel .cabp{display:flex;align-items:center;gap:6px;margin-bottom:10px}#panel .cabp h3{margin-right:auto;font-size:22px}
+.ic{width:44px;height:44px;border:1px solid var(--line);background:none;font-size:20px;line-height:1}
+.tabs{display:flex;border-bottom:1px solid var(--line);margin:14px 0}.tabs button{flex:1 1 auto;border:0;background:none;min-height:44px;padding:6px 4px;font-size:15px;border-radius:0;color:var(--soft)}.tabs button[aria-selected=true]{color:var(--red);font-weight:700;box-shadow:inset 0 -3px var(--red)}
+.est{display:inline-block;font-size:14px;font-weight:600;padding:3px 10px;border-radius:5px;border:1px solid var(--line);color:var(--soft);margin-bottom:10px}.est.si{background:light-dark(#dff2e3,#1d3d28);color:light-dark(#14532d,#b5e8c3);border-color:transparent}.ojo{background:var(--wash);border-radius:8px;padding:12px 14px;margin:6px 0 16px}.ojo p{margin:4px 0 0}mark{background:light-dark(#ffe58a,#6a5510);color:inherit}
+.glo{margin-top:12px;font-size:15px;border:1px solid var(--line);border-radius:8px;padding:8px 12px}.glo p{margin:2px 0}
+.idea{font-size:20px;line-height:1.35;font-weight:600}.ex h4{margin:16px 0 2px;font-size:15px;color:var(--red)}
+.col{width:36px;height:36px;border-radius:50%;border:2px solid var(--line);padding:0}.col[aria-pressed=true]{border-color:var(--ink);box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--ink)}
+.item{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;padding:12px 4px;border-radius:0}.item:hover{background:var(--wash)}.item strong{color:var(--red);display:block}
+.pal{display:flex;gap:12px;align-items:baseline;justify-content:space-between}.pal em{font:400 20px serif}
+textarea{width:100%;min-height:130px;resize:vertical}
+.fin{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px;padding-top:18px;border-top:1px solid var(--line)}
+.seg{display:flex}.seg .b:first-child{border-radius:6px 0 0 6px}.seg .b:last-child{border-radius:0 6px 6px 0;margin-left:-1px}
+.tsec{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;margin:22px 0 4px;max-width:68ch}.tsec h3{font-size:20px}.tsec button{border:0;background:none;color:var(--red);min-height:44px;padding:0;text-decoration:underline;font-size:15px}
+#est{font-size:17px;max-width:70ch}.sec{padding:30px 0;border-top:1px solid var(--line)}.sec h3{font-size:28px}.sec h4{margin:22px 0 4px;font-size:17px;color:var(--red)}.sec .pasa .v{margin:0;padding:3px 0}.sec .est{margin:8px 0 0}
+.ep{gap:6px 18px;font-size:16px}blockquote{margin:0 0 14px;padding:12px 16px;background:var(--wash);border-radius:8px}blockquote p{font-family:Literata,Georgia,serif;font-size:18px;margin:0}blockquote .pq{font:16px/1.5 Figtree,sans-serif;margin-top:6px}.cit{display:block;color:var(--soft);font-family:Literata,Georgia,serif;margin-top:4px}ol{margin:0;padding-left:1.3em}li{margin-bottom:6px}
+@media(max-width:959px){#lado.ind{display:none}}#indice{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto}
+@media(min-width:960px){#leer .cols{grid-template-columns:minmax(0,1fr) 410px}#lado #panel{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;margin:0}}
+@media(max-width:600px){.w{padding-inline:16px}#cab h2{font-size:34px}}
+</style>
+<div id="aviso" role="alert" hidden style="background:var(--wash);border-bottom:1px solid var(--red)"><div class="w row" style="padding-block:10px"><span id="avT" style="flex:1 1 260px"></span><button class="b" data-a="reint">Reintentar</button></div></div>
+<main class="w">
+<section id="leer">
+<div class="bar row"><button class="ic" data-a="ant" aria-label="Capítulo anterior">‹</button><select id="selL" aria-label="Libro"></select><select id="selC" aria-label="Capítulo"></select><button class="ic" data-a="sig" aria-label="Capítulo siguiente">›</button><span class="seg" role="group" aria-label="Forma de estudio"><button class="b" id="mV" data-a="mver" aria-pressed="true">Versículos</button><button class="b" id="mS" data-a="msec" aria-pressed="false">Secciones</button></span>
+<button class="b" id="verEx" data-a="verex" aria-pressed="false">Explicación bajo cada verso</button><button class="b" id="oir" data-a="oir" hidden>Escuchar</button>
+<button class="ic" data-a="menos" aria-label="Letra más pequeña">A−</button><button class="ic" data-a="mas" aria-label="Letra más grande">A+</button><a class="b" id="r60" target="_blank" rel="noopener">Abrir en RVR60 ↗</a></div>
+<div class="cols"><div><div id="cab"></div><div id="texto"><p>Abriendo la Biblia…</p></div><div id="est" hidden></div><div class="fin" id="fin" hidden></div></div><aside id="lado"></aside></div>
+</section>
+<section id="buscar" hidden><h2>Buscar en toda la Biblia</h2><p class="s" style="margin-top:8px">Escribe palabras (amor obras), una frase entre comillas o una cita como Juan 3:16. Puedes usar los nombres de hoy: Jerusalén, Belén, Betsabé.</p>
+<form id="fb" class="row"><input id="q" type="search" aria-label="Qué buscar" style="flex:1 1 260px"><select id="qd" aria-label="Dónde"><option value="">Toda la Biblia</option><option value="A">Antiguo Testamento</option><option value="N">Nuevo Testamento</option></select><button class="b p">Buscar</button></form><details style="margin-top:14px"><summary>Glosario: <span id="gloN" style="margin:0 .3em"></span> palabras antiguas explicadas</summary><dl id="glo" style="max-width:80ch"></dl></details><div id="res" aria-live="polite" style="margin-top:18px;max-width:80ch"></div></section>
+<section id="ruta" hidden><h2>La Biblia en el orden de los hechos</h2><p style="max-width:70ch;margin-top:10px">Dos etapas: primero la columna vertebral, con los pasajes que sostienen la historia; después, los 1.189 capítulos. Las fechas y el orden son aproximados.</p>
+<div id="planL"></div><div class="row" style="margin-bottom:18px"><button class="b" data-a="etapa" data-e="eje">1. Columna vertebral</button><button class="b" data-a="etapa" data-e="todo">2. Biblia completa</button></div><div id="rutaL"></div></section>
+<style>.barra{height:12px;background:var(--wash);border-radius:6px;overflow:hidden;margin:8px 0 26px}.barra div{height:100%;background:#b80f2c}
+.era{display:grid;grid-template-columns:minmax(0,1fr);gap:8px 32px;padding:22px 0;border-top:1px solid var(--line)}@media(min-width:800px){.era{grid-template-columns:330px minmax(0,1fr)}}.era h3{font-size:24px}.era .item{padding:10px 4px}.era .ok strong::before{content:"✓ "}
+#mensajes .g{display:grid;gap:36px;grid-template-columns:minmax(0,1fr)}@media(min-width:900px){#mensajes .g{grid-template-columns:360px minmax(0,1fr)}}label{display:block;font-weight:600;margin-bottom:12px}label input,label select,label textarea{display:block;width:100%;margin-top:4px;font-weight:400}
+#mV0{white-space:pre-wrap;max-width:68ch}#mV0,#mE{font:18px/1.65 Literata,Georgia,serif}#mE{min-height:62vh;padding:16px}
+#pul{width:100vw;height:100dvh;max-width:none;max-height:none;border:0;padding:0;background:var(--bg);color:var(--ink)}#pul[open]{display:flex;flex-direction:column}.pulb{padding:10px 16px;border-bottom:1px solid var(--line)}.pulb strong{margin-right:auto;font-size:22px;font-variant-numeric:tabular-nums}#pulT{overflow:auto;flex:1;padding:24px max(16px,calc(50vw - 24em)) 40vh;font:var(--pf,26px)/1.5 Literata,Georgia,serif}#pulT h2{font-size:1.5em;margin-bottom:.6em}#pulT h3{font-size:1.15em;margin:1.2em 0 .4em;color:var(--red)}#pulT .q{background:var(--wash);padding:.5em .7em;border-radius:8px}
+.plan{background:var(--wash);border-radius:10px;padding:20px;margin:0 0 24px;max-width:760px}.plan h3{font-size:24px;margin-bottom:8px}.pl{border-top:1px solid var(--line)}.plan .item:hover{background:none;text-decoration:underline}
+</style>
+<section id="mensajes" hidden><h2>Preparar mensaje</h2><p style="max-width:70ch;margin-top:10px">Un borrador para leer o grabar, con introducción, puntos y cierre. Las citas se copian del texto de esta Biblia, no de memoria.</p>
+<div class="g"><form id="fm"><label>Pasaje base<input id="mP" placeholder="Hebreos 10:24-25"></label><label>Tema o pregunta<input id="mT" placeholder="¿Y cuando no tengo ganas?"></label><label>¿Para quién?<select id="mA"><option>Congregación</option><option>Jóvenes</option><option>Niños</option><option>Personas que no van a la iglesia</option><option>Audio para WhatsApp</option></select></label><label>Duración<select id="mM"><option value="3">3 minutos</option><option value="5">5 minutos</option><option value="8" selected>8 minutos</option><option value="15">15 minutos</option><option value="25">25 minutos</option></select></label><label>Algo que quieras incluir<textarea id="mX" style="min-height:90px"></textarea></label><div class="row"><button class="b p" id="mGo">Escribir borrador</button><button type="button" class="b" data-a="mnuevo">Escribirlo yo</button></div><p id="mNoIA" class="s" hidden style="margin-top:10px">Aquí puedes escribir y editar mensajes. Los borradores automáticos funcionan en la página dentro de Claude.</p><p id="mMsg" class="s" role="status" style="margin-top:10px"></p></form>
+<div><div id="mV0" hidden></div><div id="mEd" hidden><div class="row"><button class="b p" data-a="mpul">Leer en grande</button><button class="b" id="mDx" data-a="mword">Word</button><button class="b" id="mTx" data-a="mtxt">Texto</button><button class="b" data-a="mcopia">Copiar</button><button class="b" id="mUn" data-a="mante" hidden>Versión anterior</button></div>
+<label for="mE" class="s" style="font-weight:400;margin:12px 0 6px">La primera línea es el título. Las líneas cortas sin punto final son encabezados.</label><textarea id="mE" spellcheck="true"></textarea><p class="s"><span id="mDur"></span> <span id="mMsg2" role="status"></span></p>
+<div class="row"><input id="mI" aria-label="Cita para insertar" placeholder="Juan 3:16" style="flex:1 1 150px"><button class="b" data-a="mins">Insertar versículo</button></div><div class="row" id="mAj" style="margin-top:8px"><input id="mQ" aria-label="Qué cambiar en el mensaje" placeholder="Más breve, agrega un ejemplo del mar…" style="flex:1 1 220px"><button class="b" data-a="majusta">Ajustar con Claude</button></div><div id="mCit"></div></div>
+<h3 style="margin:26px 0 6px">Guardados</h3><div id="mL"></div></div></div><dialog id="pul" aria-label="Lectura en grande"><div class="row pulb"><strong id="pulR"></strong><button class="b" data-a="pulme" aria-label="Letra más pequeña">A−</button><button class="b" data-a="pulm" aria-label="Letra más grande">A+</button><button class="b" data-a="pulx">Cerrar</button></div><div id="pulT" tabindex="0"></div></dialog></section>
+<section id="notas" hidden><div class="row"><h2 style="margin-right:auto">Mis notas y versículos marcados</h2><button class="b" data-a="ncopia">Copiar todo</button><button class="b" data-a="resp">Descargar respaldo</button><label class="b" style="margin:0;font-weight:400;cursor:pointer">Cargar respaldo<input type="file" id="carga" accept=".json" style="position:absolute;opacity:0;width:1px;height:1px;min-height:0;padding:0"></label></div><p class="s" id="nEst" style="margin-top:8px"></p><div id="nL" style="max-width:80ch"></div></section>
+<section id="revision" hidden><h2>Revisión de explicaciones</h2><p style="max-width:70ch;margin-top:10px">Los visitantes solo ven las explicaciones aprobadas. Los borradores los ven tú y quienes editan contigo.</p><div id="rvL" style="max-width:80ch"></div></section>
+</main>
+<footer style="border-top:1px solid var(--line);padding-block:22px 40px"><div class="w s"><p style="max-width:85ch"><strong>Sobre el texto.</strong> Esta Biblia usa la Reina-Valera 1909, de dominio público, con acentos antiguos actualizados (á, fué → a, fue). La Reina-Valera 1960 tiene derechos reservados de Sociedades Bíblicas; por eso se abre en su sitio autorizado.</p><p style="max-width:85ch"><strong>Sobre las explicaciones.</strong> Las escribe Claude como borrador y una persona las aprueba antes de que las vean los visitantes. Son una ayuda para estudiar: compáralas siempre con la Escritura.</p><p style="max-width:85ch;margin:0">Referencias cruzadas: OpenBible.info (CC BY). Hebreo y griego: diccionario de Strong, Open Scriptures (CC BY-SA); la relación con cada palabra en español es aproximada.</p></div></footer>
+<div id="toast" role="status" hidden style="position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#19161a;color:#fff;padding:12px 18px;border-radius:8px;z-index:9;max-width:90vw;border:1px solid #6b626a"></div>
+<script src="app.js"></script>
+</body></html>
